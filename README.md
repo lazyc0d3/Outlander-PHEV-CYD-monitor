@@ -1,3 +1,6 @@
+<img width="779" height="560" alt="Outlander PHEV obd CYD" src="https://github.com/user-attachments/assets/7ac9af3d-4511-49a6-8965-f6e2d6eba9b8" />
+
+
 # CYD-OBD2 — Mitsubishi Outlander PHEV Edition (V5)
 
 A metric, PHEV-focused adaptation of [Grey-Lancaster/CYD-OBD2](https://github.com/Grey-Lancaster/CYD-OBD2), developed for the **2020 Mitsubishi Outlander PHEV** using the **2.8-inch ESP32-2432S028 Cheap Yellow Display (ILI9341, inverted colours, `cyd2b`)** and a Bluetooth Classic ELM327-compatible adapter.
