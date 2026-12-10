@@ -1,0 +1,1 @@
+Removed HV power tile and unused PID; removed extra raw Bluetooth capture. Retained provisional SOC and MAF fuel estimate from v3. Lower-left tile intentionally blank. Source only; not compiled or hardware tested.

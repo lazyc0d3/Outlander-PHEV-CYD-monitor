@@ -1,0 +1,1 @@
+V5: average estimated fuel consumption in bottom-left tile. Trapezoidal integration of fresh speed and fuel-rate samples, including idle and EV driving. Starts at boot; displays -- until 100 m sampled. Pauses outside GAUGES and during invalid samples or gaps over 4 s; does not extrapolate missing intervals. RAM only. Source not compiled or hardware tested.

@@ -1,0 +1,1 @@
+Build with pio run -e cyd2b -t upload. Live gauges and freeze-frame screen/web display use metric units. Stored freeze frames and JSON API retain original imperial format for compatibility; freeze-frame speed is approximate due to original rounding. Original prebuilt binaries are not included. Source not compiled or hardware tested.
